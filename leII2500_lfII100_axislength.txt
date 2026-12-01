@@ -1,0 +1,17 @@
+Rbreviuscula.hap1.chr_rep2_censel19_loops_leII2500_lfII100 8150.215
+Rbreviuscula.hap1.chr_rep3_censel19_loops_leII2500_lfII100 8220.349
+Rcephalotes.hap2.chr_rep1_censel19_loops_leII2500_lfII100 7600.9746
+Rcephalotes.hap2.chr_rep2_censel19_loops_leII2500_lfII100 7398.5054
+Rcephalotes.hap2.chr_rep3_censel19_loops_leII2500_lfII100 8318.415
+Rcolorata.hap1.chr_rep1_censel19_loops_leII2500_lfII100 8158.54
+Rcolorata.hap1.chr_rep2_censel19_loops_leII2500_lfII100 7638.558
+Rcolorata.hap1.chr_rep3_censel19_loops_leII2500_lfII100 8128.847
+Rhync_ciliata_6041A.hic.hap1.out_JBAT.FINAL.chr_rep1_censel19_loops_leII2500_lfII100 7240.4736
+Rhync_ciliata_6041A.hic.hap1.out_JBAT.FINAL.chr_rep2_censel19_loops_leII2500_lfII100 7359.6445
+Rhync_ciliata_6041A.hic.hap1.out_JBAT.FINAL.chr_rep3_censel19_loops_leII2500_lfII100 6954.9355
+Rhync_corymbosa_6179D.asm.hic.FINAL.hap1.chr_rep1_censel19_loops_leII2500_lfII100 8543.037
+Rhync_corymbosa_6179D.asm.hic.FINAL.hap1.chr_rep2_censel19_loops_leII2500_lfII100 7640.7446
+Rhync_corymbosa_6179D.asm.hic.FINAL.hap1.chr_rep3_censel19_loops_leII2500_lfII100 7897.785
+Rhync_nervosa_6321B.asm.hic.hap1.p_ctg.FINAL.chr_rep1_censel19_loops_leII2500_lfII100 6957.394
+Rhync_nervosa_6321B.asm.hic.hap1.p_ctg.FINAL.chr_rep2_censel19_loops_leII2500_lfII100 7462.8755
+Rhync_nervosa_6321B.asm.hic.hap1.p_ctg.FINAL.chr_rep3_censel19_loops_leII2500_lfII100 7750.7036

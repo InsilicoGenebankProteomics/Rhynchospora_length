@@ -1,0 +1,6 @@
+Rhynchospora_breviuscula	368174147	370478156
+Rhynchospora_cephalotes	303606085	303631510
+Rhynchospora_ciliata	462117430	441783790
+Rhynchospora_colorata	432477466	430351217
+Rhynchospora_corymbosa	348126674	338896338
+Rhynchospora_nervosa	450937689	455796437
